@@ -1,31 +1,40 @@
-About Me: Heysem Omar
-I am an Applied Computer Science student at the Hochschule Hannover in Germany. Before moving into software development, I studied Materials Science and Engineering in Turkey and Germany, which gave me a strong analytical foundation and problem-solving mindset.
-I am passionate about coding and continuously building my technical skills through university projects and independent learning.
-Current Focus:
-I am currently studying advanced programming, theoretical computer science, and operating systems and networks.
-I possess advanced knowledge in Java, and I am experienced with Python and MS Office.
-I am actively looking to apply my academic knowledge to real-world software projects.
+# Heysem Omar
 
-Autonomous Driving with PiCar-X During my Startprojekt course, I collaborated in a team of five to program a self-driving robotic car.
-Tech Stack: Python, Raspberry Pi OS, OpenCV.
-Hardware: Raspberry Pi 4, SunFounder PiCar-X kit, grayscale line detectors, ultrasonic sensors, and a 2-axis camera module.
-Project Scope: We developed the logic for the vehicle to autonomously navigate environments and process live sensor data.
-Key Features: Our team implemented scripts for the car to perform specific movement patterns like figure-eights and controlled acceleration over set distances.
- We also integrated grayscale sensors for line tracking and cliff detection, ultrasonic sensors for automated obstacle avoidance, and utilized computer vision for color and face recognition
+Applied Computer Science student at Hochschule Hannover, focused on backend development, software verification, automation, and identity-related access control.
 
-Featured Academic Projects
-SafeDigi Game: Das Digitale Duell During my Programming Project course, I developed an interactive educational game designed to teach digital security and media literacy to children and young adults.
-Tech Stack: Java, Java Swing, Markdown, Pandoc.
-Project Scope: I built a quiz-style duel game where the player acts as a SafeGuard defending against a virtual MalwareMaster by answering cybersecurity questions across three difficulty levels.
-Key Features: I implemented a modular software architecture including dynamic question generators, a graphical user interface using Java Swing and CardLayout, and animated character panels with health bars using JProgressBar. I also managed the project documentation and formatted time planning using Markdown and Pandoc.
+I build tested software with Python and Java and use Git, GitHub/GitLab, Flask, Flask-SocketIO, PowerShell, Linux, and Microsoft 365. I am currently looking for a Werkstudent position in software development, test automation, IAM, or IT infrastructure in the Hannover region.
 
-Languages
-I thrive in international environments and speak five languages fluently:
-Arabic (Native)
-Kurdish (Native)
-Turkish (C1)
-German (C1)
-English (B2)
+## Technical Skills
 
-Contact
-Email: heysem.i.omar@gmail.com
+- **Languages:** Python, Java, PowerShell, JavaScript
+- **Backend:** Flask, Flask-SocketIO, REST/HTTP, JSON
+- **Testing:** Python `unittest`, regression testing, domain-specific validators
+- **Tools:** Git, GitHub, GitLab, OpenCode, Linux, VS Code
+- **Microsoft:** Microsoft 365, Teams, SharePoint Online
+- **Foundations:** Operating systems, computer networks, relational databases
+
+## Featured Projects
+
+### [Connect Four Verification Harness](https://github.com/heysemiomar-sketch/connect-four-harness)
+
+A private team repository for a Python-based OpenCode verification harness. It includes domain-specific board and game validators, automated tests, permission controls, and a documented fail-fix-recheck-pass workflow. The repository remains private pending team approval.
+
+### [ChatRange Visual Exporter](https://github.com/heysemiomar-sketch/chatrange-visual-exporter)
+
+A Manifest V3 browser extension for selecting a range of messages in an AI conversation and exporting ordered, high-resolution visual content locally. The current prototype includes message-range selection, viewport capture, cropping, preview, and PNG export workflows.
+
+### SafeDigi — Das Digitale Duell
+
+A Java Swing educational game about digital security and media literacy. The project uses modular screens, dynamic question generation, `CardLayout`, animated character panels, and `JProgressBar` health indicators.
+
+## What I Am Looking For
+
+A Werkstudent role in software development, backend engineering, test automation, IAM, or IT infrastructure in the Hannover region.
+
+## Languages
+
+Arabic and Kurdish (native), German (C1), Turkish (C1), English (B2).
+
+## Contact
+
+Email: [heysem.i.omar@gmail.com](mailto:heysem.i.omar@gmail.com)
